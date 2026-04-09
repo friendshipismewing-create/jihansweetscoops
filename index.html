@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IceDream</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <h1>IceDream</h1>
+        <p>Toko Es Krim Digital</p>
+      </div>
+
+      <nav class="menu" id="menu">
+        <a href="#beranda">Beranda</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#admin">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline" id="openLogin">Login Admin</button>
+        <button class="btn btn-menu" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="tag">Website Penjualan Es Krim</span>
+          <h2>Es krim lezat dengan tampilan website modern dan menarik</h2>
+          <p>
+            IceDream adalah contoh website digital bertema jualan es krim yang memiliki
+            tampilan menarik, katalog produk, testimoni, kontak, serta login admin
+            untuk mengelola produk.
+          </p>
+          <div class="hero-buttons">
+            <a href="#produk" class="btn">Lihat Produk</a>
+            <a href="#kontak" class="btn btn-outline">Hubungi Kami</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat-box">
+              <h3>18+</h3>
+              <p>Varian Rasa</p>
+            </div>
+            <div class="stat-box">
+              <h3>1.250+</h3>
+              <p>Pelanggan</p>
+            </div>
+            <div class="stat-box">
+              <h3>4.9/5</h3>
+              <p>Rating</p>
+            </div>
+            <div class="stat-box">
+              <h3>Fresh</h3>
+              <p>Setiap Hari</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p class="small">Best Seller</p>
+          <h3>Triple Choco Sundae</h3>
+          <p class="hero-price">Rp28.000</p>
+          <div class="preview-grid">
+            <div class="preview-box">
+              <h4>Rasa Premium</h4>
+              <p>Perpaduan coklat, vanila, dan topping spesial.</p>
+            </div>
+            <div class="preview-box">
+              <h4>Admin Dashboard</h4>
+              <p>Kelola produk dengan fitur tambah, edit, dan hapus.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="section light">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <span class="tag">Produk IceDream</span>
+            <h2>Katalog es krim favorit pelanggan</h2>
+            <p>Pilih varian es krim terbaik dengan tampilan katalog yang rapi dan mudah dicari.</p>
+          </div>
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Cari produk..." />
+          </div>
+        </div>
+        <div class="product-grid" id="productList"></div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Tentang Kami</span>
+          <h2>IceDream hadir untuk menemani momen manismu</h2>
+          <p>
+            Kami menyediakan es krim dengan berbagai rasa dan topping menarik, dikemas
+            dalam website yang responsif, cepat, dan nyaman digunakan di desktop maupun mobile.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <div class="card">
+            <h3>Bahan Berkualitas</h3>
+            <p>Menggunakan bahan pilihan agar rasa tetap nikmat dan creamy.</p>
+          </div>
+          <div class="card">
+            <h3>Desain Menarik</h3>
+            <p>Tampilan website dibuat modern dan eye-catching untuk menarik pelanggan.</p>
+          </div>
+          <div class="card">
+            <h3>Login Admin</h3>
+            <p>Tersedia sistem login admin untuk pengelolaan katalog produk.</p>
+          </div>
+          <div class="card">
+            <h3>Mobile Friendly</h3>
+            <p>Dapat diakses dengan nyaman melalui HP, tablet, maupun laptop.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="section light">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Testimoni</span>
+          <h2>Apa kata pelanggan kami?</h2>
+          <p>Testimoni membantu meningkatkan kepercayaan calon pelanggan pada toko online.</p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Es krimnya enak banget dan websitenya lucu, jadi pengen order lagi.</p>
+            <h4>Nadia</h4>
+            <span>Pelanggan</span>
+          </div>
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Katalog produknya jelas, gampang dipakai, dan login adminnya berfungsi.</p>
+            <h4>Rizky</h4>
+            <span>Mahasiswa</span>
+          </div>
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Cocok dijadikan contoh website jualan digital untuk tugas presentasi.</p>
+            <h4>Farah</h4>
+            <span>Content Creator</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Admin Area</span>
+          <h2>Dashboard Pengelolaan Produk</h2>
+          <p>Bagian ini menunjukkan bahwa website memiliki fitur login admin dan manajemen produk.</p>
+        </div>
+
+        <div id="adminNotice" class="notice warning">
+          Anda belum login sebagai admin. Klik tombol <strong>Login Admin</strong> di bagian atas.
+        </div>
+
+        <div id="adminPanel" class="admin-layout hidden">
+          <div class="card">
+            <h3 id="formTitle">Tambah Produk Baru</h3>
+            <form id="productForm">
+              <input type="hidden" id="productId" />
+
+              <label>Nama Produk</label>
+              <input type="text" id="name" required />
+
+              <label>Kategori</label>
+              <input type="text" id="category" required />
+
+              <label>Harga</label>
+              <input type="text" id="price" required />
+
+              <label>Deskripsi Singkat</label>
+              <textarea id="description" required></textarea>
+
+              <label>Topping / Detail</label>
+              <textarea id="details" rows="5" required></textarea>
+
+              <div class="form-actions">
+                <button type="submit" class="btn">Simpan Produk</button>
+                <button type="button" class="btn btn-outline" id="resetForm">Reset</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Informasi Login</h3>
+            <p><strong>Username:</strong> admin</p>
+            <p><strong>Password:</strong> admin123</p>
+            <p class="muted">Data produk akan tersimpan di browser menggunakan localStorage.</p>
+            <button class="btn btn-danger" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section dark">
+      <div class="container">
+        <div class="section-head white">
+          <span class="tag dark-tag">Kontak</span>
+          <h2>Hubungi IceDream</h2>
+          <p>Informasi kontak yang jelas akan meningkatkan kepercayaan pelanggan.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card dark-card">
+            <h3>Email</h3>
+            <p>hello@icedream.id</p>
+          </div>
+          <div class="card dark-card">
+            <h3>Telepon</h3>
+            <p>+62 812 1111 2222</p>
+          </div>
+          <div class="card dark-card">
+            <h3>Alamat</h3>
+            <p>Jakarta, Indonesia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© 2026 IceDream. Website jualan es krim digital.</p>
+      <p>Modern • Responsive • Login Admin</p>
+    </div>
+  </footer>
+
+  <div class="modal hidden" id="loginModal">
+    <div class="modal-box">
+      <button class="close-btn" id="closeLogin">×</button>
+      <h3>Login Admin</h3>
+      <p class="muted">Gunakan akun demo untuk mengakses dashboard admin.</p>
+
+      <form id="loginForm">
+        <label>Username</label>
+        <input type="text" id="username" required />
+
+        <label>Password</label>
+        <input type="password" id="password" required />
+
+        <p class="login-info">Demo login: <strong>admin</strong> / <strong>admin123</strong></p>
+        <p id="loginError" class="error-text"></p>
+
+        <button type="submit" class="btn full">Masuk</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
